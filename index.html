@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Nutricional: Araceli Montes</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        .animation-fade-in {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 font-sans text-gray-800">
+
+    <!-- Container Principal -->
+    <div class="max-w-5xl mx-auto bg-white shadow-xl min-h-screen flex flex-col relative overflow-hidden">
+        
+        <!-- HEADER VERO -->
+        <header class="bg-[#09825d] text-white pt-8 pb-6 px-8 relative z-10 overflow-hidden">
+            <!-- Patrón de fondo sutil -->
+            <div class="absolute top-0 right-0 w-96 h-96 bg-white opacity-5 transform rotate-45 translate-x-32 -translate-y-32"></div>
+            <div class="absolute bottom-0 right-1/4 w-64 h-64 bg-white opacity-5 transform rotate-45 translate-y-32"></div>
+            
+            <div class="relative z-20">
+                <p class="text-sm font-bold tracking-wider mb-3 opacity-90">BIO-RESET 360</p>
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
+                    Plan Nutricional: Araceli Montes.
+                </h1>
+                <div class="flex items-center text-lg font-medium opacity-95">
+                    <i data-lucide="activity" class="w-6 h-6 mr-2"></i>
+                    <span>Fase 2: Fortalecimiento y Limpieza Metabólica</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- TABS NAVIGATION -->
+        <div class="border-b border-gray-200 bg-white px-4 md:px-8 flex space-x-1 overflow-x-auto relative z-20">
+            <button id="btn-bienvenida" onclick="switchTab('bienvenida')" class="tab-btn py-4 px-6 text-sm font-bold tracking-wider transition-colors duration-200 whitespace-nowrap">
+                BIENVENIDA
+            </button>
+            <button id="btn-menus" onclick="switchTab('menus')" class="tab-btn py-4 px-6 text-sm font-bold tracking-wider transition-colors duration-200 whitespace-nowrap">
+                MENUS
+            </button>
+            <button id="btn-suplementacion" onclick="switchTab('suplementacion')" class="tab-btn py-4 px-6 text-sm font-bold tracking-wider transition-colors duration-200 whitespace-nowrap">
+                SUPLEMENTACION
+            </button>
+            <button id="btn-guias" onclick="switchTab('guias')" class="tab-btn py-4 px-6 text-sm font-bold tracking-wider transition-colors duration-200 whitespace-nowrap">
+                GUÍAS Y TABLA
+            </button>
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="flex-grow p-4 md:p-8 pb-24">
+            
+            <!-- TAB: BIENVENIDA -->
+            <div id="bienvenida" class="tab-content space-y-6 animation-fade-in hidden">
+                <!-- Tarjeta Verde Claro -->
+                <div class="bg-[#eefcf4] rounded-2xl p-8 border border-green-100">
+                    <h2 class="text-2xl font-bold text-[#09825d] mb-6">
+                        ¡Felicidades por tus avances, Araceli!
+                    </h2>
+                    <div class="space-y-4 text-gray-800 text-base leading-relaxed">
+                        <p>
+                            Hemos logrado lo más importante: rescatar la salud de tus riñones y despertar tu metabolismo con una tiroides que ya trabaja a un ritmo perfecto.
+                        </p>
+                        <p>
+                            En esta segunda fase de <strong>"Fortalecimiento y Limpieza Metabólica"</strong>, nuestro enfoque principal será barrer el exceso de grasa en sangre para reducir el colesterol total y el LDL mientras elevamos tu protección con el HDL, apoyándonos en dosis terapéuticas de Omega-3 que actuarán como un solvente natural en tus arterias.
+                        </p>
+                        <p>
+                            Continuaremos con un control preciso de la glucosa mediante alimentos con fibra barrendera como la avena integral y legumbres perfectamente remojadas, asegurando que cada nutriente trabaje a favor de tu energía y de la construcción de cimientos sólidos de masa muscular.
+                        </p>
+                        <p>
+                            Tu cuerpo ya tiene el "permiso" hormonal para fortalecerse. Usaremos la proteína exacta para que, junto con tus ejercicios de fuerza, ganes músculo real, lo que te dará más energía y estabilidad.
+                        </p>
+                        <p>
+                            Con la ayuda del magnesio para relajar tus vasos sanguíneos y potenciar tu sensibilidad a la insulina, este plan es la herramienta definitiva para eliminar el hinchazón de tus pies, ganar fuerza real con el ejercicio de fuerza y consolidar el retroceso de la enfermedad que ya hemos iniciado con tanto éxito. <strong class="text-[#09825d]">(Importante hacer pesas 3 veces x semana).</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Grid 2 Columnas: Objetivo y Datos -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Objetivo -->
+                    <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm flex flex-col justify-center">
+                        <div class="flex items-center mb-4">
+                            <i data-lucide="heart" class="w-6 h-6 text-red-500 mr-2"></i>
+                            <h3 class="text-xl font-bold text-[#1e293b]">Objetivo del Mes</h3>
+                        </div>
+                        <p class="text-gray-700 text-lg">
+                            Bajar el colesterol (275) y triglicéridos (265) sin descuidar el riñón.
+                        </p>
+                    </div>
+
+                    <!-- Datos Clínicos -->
+                    <div class="bg-[#f8fafc] border border-gray-200 rounded-2xl p-6 shadow-sm">
+                        <div class="flex items-center mb-6">
+                            <i data-lucide="info" class="w-6 h-6 text-blue-500 mr-2"></i>
+                            <h3 class="text-xl font-bold text-[#1e293b]">Datos Clínicos</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Peso / Estatura:</span>
+                                <span class="font-bold text-gray-900">93 kg / 170 cm</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Carbohidratos:</span>
+                                <span class="font-bold text-gray-900">205 g</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Proteína:</span>
+                                <span class="font-bold text-[#09825d]">76 g</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-600">Lípidos:</span>
+                                <span class="font-bold text-gray-900">75 g</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB: MENUS -->
+            <div id="menus" class="tab-content space-y-6 animation-fade-in hidden">
+                <!-- Regla Banner -->
+                <div class="bg-[#fffbeb] border border-[#fde68a] rounded-xl p-4 flex items-start text-[#92400e]">
+                    <i data-lucide="info" class="w-5 h-5 mr-3 flex-shrink-0 mt-0.5"></i>
+                    <p>
+                        <strong>Regla de la Semana:</strong> Carnes rojas 2 veces por semana, variar los 3 menús.
+                    </p>
+                </div>
+
+                <!-- Grid de Menús -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+                    
+                    <!-- MENU 1 -->
+                    <div class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden">
+                        <div class="bg-[#009e6b] text-white text-center py-4 font-bold text-xl">
+                            Menú 1
+                        </div>
+                        <div class="p-5 space-y-6">
+                            
+                            <!-- 1. Al despertar -->
+                            <div>
+                                <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-1">Snack</p>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-3">1. Al despertar</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Plátano: 0.5 pieza (54 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Almendras: 10 piezas (10 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 2. Desayuno -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">2. Desayuno</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Avocado toast con huevo:</p>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 rebanada de Pan (tostado fibra wonder).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 Huevo entero revuelto (50 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.5 pieza de Aguacate (46.5 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.4 cucharadita de Pimienta negra.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Nopales cocidos: 1 taza (149 g).</span>
+                                    </li>
+                                </ul>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Papaya con yogur:</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 taza de Papaya (150 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Blueberries (15 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>140 ml de Yogurt natural de leche descremada.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 3. Comida -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">3. Comida</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Filete de pescado con espárragos:</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>160 g de Filete de pescado.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>3 piezas de Espárragos cocidos (45 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>10 ml de Zumo de limón.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>3 cucharaditas de Aceite de oliva (15 ml).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.5 taza de Arroz integral crudo (100 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.5 pieza de Calabacita italiana (55 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Tostada: 2 piezas (48 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Aguacate: 1.25 piezas (116.2 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 4. Cena -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">4. Cena</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Yogurt con fresa, arándanos y avena:</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.25 taza de Avena cocida. (10 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.25 taza de Arándano (37.5 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>4 piezas de Fresas (48 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>10 piezas de Almendras (10 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.5 taza de Leche descremada (122.5 ml).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- MENU 2 -->
+                    <div class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden">
+                        <div class="bg-[#009e6b] text-white text-center py-4 font-bold text-xl">
+                            Menú 2
+                        </div>
+                        <div class="p-5 space-y-6">
+                            
+                            <!-- 1. PRE WORK OUT -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">1. PRE WORK OUT</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Manzana roja: 2 piezas (212 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Nuez: 6 mitades (8.6 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 2. Desayuno -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">2. Desayuno</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Huevo a la mexicana:</p>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 piezas de Huevo (100 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>60 g de Jitomate guaje.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>10 g de Cebolla blanca.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 g de Chile serrano.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 cucharaditas de Aceite de canola (10 ml).</span>
+                                    </li>
+                                </ul>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Tortilla de maíz: 3 piezas (90 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Papaya: 1 taza (155 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 3. Comida -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">3. Comida</h4>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Lenteja cocida: 0.5 taza (90 g) con 1 cucharadita de aceite de oliva (5 ml).</span>
+                                    </li>
+                                </ul>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Fajitas de pollo con morrón:</p>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>100 g de Pechuga de pollo asada.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 tazas de Pimiento rojo o verde (135 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>3 cucharadas de Cebolla picada (15 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 taza de Nopales cocidos (149 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 cucharaditas de Aceite de canola (10 ml).</span>
+                                    </li>
+                                </ul>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Guacamole:</p>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 pieza de Aguacate (113.3 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>6 rebanadas de Tomate (60 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 cucharadas de Cebolla (10 g).</span>
+                                    </li>
+                                </ul>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Tortilla de maíz: 3 piezas (66 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 4. Cena -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">4. Cena</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Pudin de chía con fresas:</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.5 taza de Yogurt natural o búlgaros (120 ml).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>3 cucharaditas de Semillas de chía (15 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>0.5 taza de Arándano (75 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>7 piezas de Fresas (84 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Extras: Agregar canela, 1 sobre de Stevia o 1 cucharadita de vainilla.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- MENU 3 -->
+                    <div class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden">
+                        <div class="bg-[#009e6b] text-white text-center py-4 font-bold text-xl">
+                            Menú 3
+                        </div>
+                        <div class="p-5 space-y-6">
+                            
+                            <!-- 1. SNACK -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">1. SNACK</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Plátano: 1 pieza (108 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Almendras: 10 piezas (10 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 2. Desayuno -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">2. Desayuno: Sándwich de Jamón o Huevo</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Sándwich:</p>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 rebanadas de Pan de caja integral (60 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 rebanadas de Jamón de pavo (42 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Lechuga (0.2 taza) y Tomate (0.5 pieza).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 cucharaditas de Mayonesa (12 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Guarnición: 1 taza de Pepino con zumo de limón y chile (180 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 3. Comida -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">3. Comida: Espagueti Poblano y Fajitas de Res</h4>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Espagueti Poblano:</p>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1.25 tazas de Espagueti cocido (176.2 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Salsa de Chile poblano (25 g), 1 cda. de crema agria descremada, cebolla, ajo y cilantro.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>1 cucharadita de Aceite de canola.</span>
+                                    </li>
+                                </ul>
+                                <p class="text-sm font-bold text-gray-800 mb-2">Fajitas de res con verduras:</p>
+                                <ul class="space-y-2 mb-4">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>120 g de Filete de carne de res.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Mezcla de: Champiñón fresco (0.25 taza), calabaza cruda (0.25 pieza), zanahoria (0.25 taza) y cebolla morada.</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>2 cucharaditas de Aceite de canola.</span>
+                                    </li>
+                                </ul>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Bebida: Agua de jamaica (300 ml) con 1 cucharadita de azúcar (5 g).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- 4. Cena -->
+                            <div>
+                                <h4 class="text-[#09825d] font-bold text-sm tracking-wide mb-2">4. Cena: Aguacate con Queso Cottage</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Aguacate relleno: 1 pieza de aguacate (93 g) rellena con 2 cucharadas de queso cottage bajo en grasa (36 g) y 4 cucharaditas de semillas de girasol (12 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Cereales: 3 piezas de tostadas (72 g).</span>
+                                    </li>
+                                    <li class="flex items-start text-sm text-gray-700">
+                                        <i data-lucide="chevron-right" class="w-4 h-4 text-[#009e6b] mr-2 mt-0.5 flex-shrink-0"></i>
+                                        <span>Postre: 1 pieza de manzana sin piel (117 g) con 1 cucharada de crema de cacahuate (5 ml).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- TAB: SUPLEMENTACION -->
+            <div id="suplementacion" class="tab-content space-y-6 max-w-4xl mx-auto animation-fade-in hidden">
+                <h2 class="text-3xl font-bold text-center text-[#1e293b] mb-10 flex items-center justify-center">
+                    💊 Suplementación Estratégica
+                </h2>
+
+                <!-- Omega 3 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 border-l-4 border-l-blue-600">
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="droplet" class="w-6 h-6 text-blue-600 mr-3"></i>
+                        <h3 class="text-xl font-bold text-blue-900">Omega-3 (Dosis Terapéutica)</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 text-lg">
+                        Actuará como un "solvente" natural para ayudar a tu hígado a dejar de fabricar grasa y limpiar tus venas por dentro.
+                    </p>
+                    <div class="bg-[#f0fdfa] text-blue-800 font-medium px-5 py-3 rounded-lg inline-block">
+                        Dosis: 1 cápsula de Promega 3 por tiempo de comida.
+                    </div>
+                </div>
+
+                <!-- Magnesio -->
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 border-l-4 border-l-purple-600">
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="zap" class="w-6 h-6 text-purple-600 mr-3"></i>
+                        <h3 class="text-xl font-bold text-purple-900">Magnesio Bisglicinato</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 text-lg">
+                        El socio de tu metabolismo. Ayudará a que tu azúcar baje y a que tus arterias se relajen, mejorando tu circulación y descanso.
+                    </p>
+                    <div class="bg-[#faf5ff] text-purple-800 font-medium px-5 py-3 rounded-lg inline-block">
+                        Dosis: 400mg por la noche para que el cuerpo se repare mientras duerme.
+                    </div>
+                </div>
+
+                <!-- Vitamina D3 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 border-l-4 border-l-orange-500">
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="activity" class="w-6 h-6 text-orange-500 mr-3"></i>
+                        <h3 class="text-xl font-bold text-orange-900">Vitamina D3 (2,000 UI)</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 text-lg">
+                        Es el "interruptor" del metabolismo. Con su TSH ya en 1.54, la Vitamina D asegura que ese ritmo se mantenga y que su sistema inmune esté fuerte.
+                    </p>
+                    <div class="bg-[#fff7ed] text-orange-800 font-medium px-5 py-3 rounded-lg inline-block">
+                        Dosis: 1 cápsula de 2,000 UI al día.
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB: GUÍAS Y TABLA -->
+            <div id="guias" class="tab-content space-y-8 animation-fade-in hidden">
+                
+                <!-- Grid Superior 4 Tarjetas -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Sodio -->
+                    <div class="bg-[#f8fafc] rounded-2xl p-6 border border-gray-200">
+                        <div class="flex items-center mb-4 text-[#1e293b]">
+                            <i data-lucide="align-justify" class="w-6 h-6 mr-2"></i>
+                            <h3 class="text-xl font-bold">El Sodio: "Regulación, no Eliminación"</h3>
+                        </div>
+                        <p class="text-gray-700 mb-4">
+                            Es un error común (y muy difícil de mantener) pedir "cero sal". Para Araceli, el enfoque es la <strong>Regla DASH</strong>:
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <div class="text-green-500 mr-2 mt-1">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                </div>
+                                <span class="text-gray-700 text-sm">No a la restricción total.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-green-500 mr-2 mt-1">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                </div>
+                                <span class="text-gray-700 text-sm"><strong>Sodio Oculto:</strong> El 70% del sodio que te hincha no viene del salero, sino de lo que viene en caja, lata, sobre o frasco (embutidos, sazonadores de cubo, conservas).</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-green-500 mr-2 mt-1">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                </div>
+                                <span class="text-gray-700 text-sm"><strong>Saborizantes Naturales:</strong> ajo, cebolla, limón, especias para que el paladar se sature de sabor y no sientas la necesidad de agregar sal extra.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-green-500 mr-2 mt-1">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                </div>
+                                <span class="text-gray-700 text-sm"><strong>El efecto del Amlodipino:</strong> El Duoalmetec, el sodio hace que ese medicamento retenga aún más agua en tus pies. Menos sal procesada = menos trabajo para el fármaco.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Agua -->
+                    <div class="bg-[#eff6ff] rounded-2xl p-6 border border-blue-100 flex flex-col justify-center">
+                        <div class="flex items-center mb-4 text-blue-900">
+                            <i data-lucide="droplet" class="w-6 h-6 mr-2"></i>
+                            <h3 class="text-xl font-bold">Agua: La dosis ideal</h3>
+                        </div>
+                        <p class="text-blue-900 font-bold mb-3">
+                            Entre 2 y 2.5 litros diarios de agua simple natural.
+                        </p>
+                        <p class="text-blue-800 text-sm leading-relaxed">
+                            El agua limpia la "tubería" (arterias) y el sodio de los procesados es el que las tapa y te hincha. El agua natural es tu mejor aliada para que la fibra de la avena funcione.
+                        </p>
+                    </div>
+
+                    <!-- Legumbres -->
+                    <div class="bg-[#ecfdf5] rounded-2xl p-6 border border-green-100 flex flex-col justify-center">
+                        <div class="flex items-center mb-3 text-green-800">
+                            <i data-lucide="leaf" class="w-6 h-6 mr-2"></i>
+                            <h3 class="text-xl font-bold">Legumbres</h3>
+                        </div>
+                        <p class="text-green-800 text-sm leading-relaxed">
+                            Son tu medicina para el colesterol de 275. El secreto es el <strong>remojo de 24 horas</strong> para que sean ligeras para tu riñón y tu digestión.
+                        </p>
+                    </div>
+
+                    <!-- Músculo -->
+                    <div class="bg-[#fff7ed] rounded-2xl p-6 border border-orange-100 flex flex-col justify-center">
+                        <div class="flex items-center mb-3 text-[#9a3412]">
+                            <span class="text-xl mr-2">💪</span>
+                            <h3 class="text-xl font-bold">Músculo</h3>
+                        </div>
+                        <p class="text-[#9a3412] text-sm leading-relaxed">
+                            La creatinina de 0.53 no es falta de comida, es falta de "albañiles". Con los 74-75 g de proteína que te calculé y tus pesas/ligas, vamos a subir ese número de forma sana.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Tabla Alimentos Estrella -->
+                <div class="pt-6">
+                    <h2 class="text-2xl font-bold text-center text-[#1e293b] mb-6">
+                        Tus Alimentos Estrella (Medicina en el Plato)
+                    </h2>
+                    
+                    <div class="overflow-x-auto rounded-xl border border-gray-200">
+                        <table class="w-full text-left border-collapse bg-white">
+                            <thead>
+                                <tr class="bg-[#1e293b] text-white">
+                                    <th class="py-4 px-6 font-semibold w-1/4">Objetivo</th>
+                                    <th class="py-4 px-6 font-semibold w-1/3">Alimentos Herramienta (3-4 ejemplos)</th>
+                                    <th class="py-4 px-6 font-semibold">Tip de Nutrióloga (El "Secreto")</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm divide-y divide-gray-200">
+                                
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-[#09825d]">Limpiar Arterias</td>
+                                    <td class="py-4 px-6 text-gray-700 leading-loose">
+                                        1. Avena Integral<br/>
+                                        2. Chía / Linaza<br/>
+                                        3. Manzana con cáscara<br/>
+                                        4. Legumbres (Frijol/Lenteja)
+                                    </td>
+                                    <td class="py-4 px-6 text-gray-700">
+                                        <strong>Fibra Soluble:</strong> Atrapa la grasa en el intestino y la saca del cuerpo antes de que tape tus venas.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-purple-700">Bajar Glucosa</td>
+                                    <td class="py-4 px-6 text-gray-700 leading-loose">
+                                        1. Nopal / Espinaca<br/>
+                                        2. Canela en polvo<br/>
+                                        3. Vinagre de manzana<br/>
+                                        4. Quinoa
+                                    </td>
+                                    <td class="py-4 px-6 text-gray-700">
+                                        <strong>Malla protectora:</strong> Estos alimentos hacen que el azúcar de tu comida entre muy lento a la sangre.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-purple-700">Proteger Riñón</td>
+                                    <td class="py-4 px-6 text-gray-700 leading-loose">
+                                        1. Claras de huevo<br/>
+                                        2. Chayote / Calabacita<br/>
+                                        3. Apio / Perejil<br/>
+                                        4. Tortilla nixtamalizada
+                                    </td>
+                                    <td class="py-4 px-6 text-gray-700">
+                                        <strong>PRAL Negativo:</strong> Son alimentos que no generan "ceniza ácida", dándole vacaciones a tu riñón.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-teal-600">Agua y Sodio</td>
+                                    <td class="py-4 px-6 text-gray-700 leading-loose">
+                                        1. Agua simple (2.5L)<br/>
+                                        2. Limón / Pimienta<br/>
+                                        3. Ajo / Cebolla<br/>
+                                        4. Agua de Jamaica
+                                    </td>
+                                    <td class="py-4 px-6 text-gray-700">
+                                        <strong>Regulación:</strong> El agua saca la basura; las especias sustituyen la sal para que tus pies no se hinchen.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-orange-600">Apoyo Tiroideo</td>
+                                    <td class="py-4 px-6 text-gray-700 leading-loose">
+                                        1. Nuez de Brasil (1 al día)<br/>
+                                        2. Setas / Champiñones<br/>
+                                        3. Pescado blanco<br/>
+                                        4. Semillas de girasol
+                                    </td>
+                                    <td class="py-4 px-6 text-gray-700">
+                                        <strong>Activadores:</strong> Tienen el Selenio y Zinc que "encienden" el Eutirox para que quemes grasa.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="py-4 px-6 font-bold text-red-600">Crear Músculo</td>
+                                    <td class="py-4 px-6 text-gray-700 leading-loose">
+                                        1. Claras de huevo<br/>
+                                        2. Lentejas remojadas<br/>
+                                        3. Pechuga de pollo<br/>
+                                        4. Pescado blanco
+                                    </td>
+                                    <td class="py-4 px-6 text-gray-700">
+                                        <strong>Ladrillos limpios:</strong> Dan fuerza a tus músculos sin ensuciar tus riñones.<br/>
+                                        <strong class="text-red-600">¡Requiere pesas/ligas!</strong>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="bg-[#111827] text-gray-300 py-6 px-8 flex flex-col md:flex-row justify-between items-center relative z-20 w-full mt-auto">
+            <div class="text-sm mb-4 md:mb-0">
+                Plan Nutricional impartido por <span class="text-[#00e676] font-bold tracking-wider">NUTRIZIAN</span>.
+            </div>
+            <div class="flex items-center text-sm font-medium text-white">
+                <i data-lucide="calendar" class="w-4 h-4 mr-2 text-gray-400"></i>
+                Próxima consulta: <span class="ml-1 font-bold">13 de Mayo 2026</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Scripts de interactividad -->
+    <script>
+        // Inicializar iconos de Lucide
+        lucide.createIcons();
+
+        // Función para cambiar de pestaña
+        function switchTab(tabId) {
+            // 1. Ocultar todas las secciones de contenido
+            document.querySelectorAll('.tab-content').forEach(el => {
+                el.classList.add('hidden');
+            });
+            
+            // 2. Mostrar la sección activa
+            document.getElementById(tabId).classList.remove('hidden');
+
+            // 3. Resetear el estilo de todos los botones
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.className = "tab-btn py-4 px-6 text-sm font-bold tracking-wider transition-colors duration-200 whitespace-nowrap text-gray-500 hover:text-gray-800 border-t-2 border-transparent";
+                btn.style.borderTopColor = 'transparent';
+            });
+
+            // 4. Aplicar el estilo activo al botón seleccionado
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.className = "tab-btn py-4 px-6 text-sm font-bold tracking-wider transition-colors duration-200 whitespace-nowrap text-[#09825d] border-t-2 border-l border-r border-[#1a56db] border-l-gray-200 border-r-gray-200 bg-white relative top-[1px]";
+            activeBtn.style.borderTopColor = '#1a56db';
+        }
+
+        // Inicializar la pestaña 'bienvenida' al cargar la página
+        document.addEventListener('DOMContentLoaded', () => {
+            switchTab('bienvenida');
+        });
+    </script>
+</body>
+</html>
